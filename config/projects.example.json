@@ -1,0 +1,22 @@
+{
+  "settings": {
+    "status_root": null,
+    "notify_waiting": true,
+    "notify_done": true,
+    "sound": true,
+    "deadline_from_status": true
+  },
+  "ignored_status_files": [],
+  "projects": [
+    {
+      "id": "my-thesis",
+      "name": "Thesis",
+      "tracked": true,
+      "status_file": null,
+      "folders": ["C:\\dev\\thesis-code", "C:\\Users\\you\\Documents\\Thesis"],
+      "deadline": "2027-01-15",
+      "importance": 3,
+      "chat_links": ["literature review https://claude.ai/chat/..."]
+    }
+  ]
+}

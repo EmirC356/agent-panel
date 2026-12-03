@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.lnk
+config/projects.json
+config/*.tmp
+config/*.bak*
+*.log
+smoke-out/
+out/
